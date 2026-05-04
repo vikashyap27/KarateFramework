@@ -12,13 +12,20 @@
 
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+		<karate.version>1.2.0</karate.version>
 	</properties>
 
 	<dependencies>
 		<dependency>
 			<groupId>com.intuit.karate</groupId>
-			<artifactId>karate-apache</artifactId>
-			<version>0.9.4</version>
+			<artifactId>karate-core</artifactId>
+			<version>${karate.version}</version>
+			<scope>test</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.intuit.karate</groupId>
+			<artifactId>karate-junit4</artifactId>
+			<version>${karate.version}</version>
 			<scope>test</scope>
 		</dependency>
 		<dependency>
@@ -26,19 +33,9 @@
 			<artifactId>cucumber-reporting</artifactId>
 			<version>5.6.0</version>
 		</dependency>
-		<dependency>
-			<groupId>com.intuit.karate</groupId>
-			<artifactId>karate-core</artifactId>
-			<version>1.2.0.RC1</version>
-		</dependency>
-		<dependency>
-			<groupId>com.intuit.karate</groupId>
-			<artifactId>karate-junit4</artifactId>
-			<version>1.1.0</version>
-			<scope>test</scope>
-		</dependency>
 	</dependencies>
 	<build>
+		<testSourceDirectory>java</testSourceDirectory>
 		<plugins>
 			<plugin>
 				<groupId>org.apache.maven.plugins</groupId>
